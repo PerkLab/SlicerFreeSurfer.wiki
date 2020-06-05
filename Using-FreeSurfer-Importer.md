@@ -1,1 +1,1 @@
-![FreeSurfer Importer Tutorial]([[Images/FreeSurferImporterTutorial.png]])
+![FreeSurfer Importer Tutorial](./Images/FreeSurferImporterTutorial.png "FreeSurfer Importer Tutorial")
