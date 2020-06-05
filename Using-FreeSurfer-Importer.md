@@ -9,3 +9,4 @@ The FreeSurfer Importer module can be used to automatically import multiple file
     - Models will be imported using the coordinate system of the orig.mgz file as a reference
 5. Select the scalar overlays to be imported
     - Scalar overlays will be applied to models of the matching hemisphere (lh/rh) that are also being imported
+6. Click "Load"
